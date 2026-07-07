@@ -1,0 +1,361 @@
+excursion_id,guide_id,country,category,base_price
+x-0001,g-0103,Spain,Local life,68.77
+x-0002,g-0093,UAE,Adventure,113.25
+x-0003,g-0015,Turkey,City tour,53.52
+x-0004,g-0107,Italy,City tour,52.75
+x-0005,g-0072,UAE,Museum,46.56
+x-0006,g-0021,Turkey,City tour,57.33
+x-0007,g-0103,Spain,Local life,57.38
+x-0008,g-0122,Spain,Nature,75.28
+x-0009,g-0075,Turkey,City tour,53.43
+x-0010,g-0088,Italy,Museum,42.5
+x-0011,g-0117,UAE,City tour,74.03
+x-0012,g-0100,Spain,Museum,40.96
+x-0013,g-0104,Turkey,City tour,56.82
+x-0014,g-0131,Spain,Adventure,119.23
+x-0015,g-0053,Turkey,Nature,106.43
+x-0016,g-0002,UAE,Local life,53.8
+x-0017,g-0088,Italy,City tour,67.02
+x-0018,g-0038,Turkey,Food,70.09
+x-0019,g-0130,Spain,Adventure,159.53
+x-0020,g-0021,Turkey,Food,76.7
+x-0021,g-0058,Thailand,Food,56.07
+x-0022,g-0022,Italy,Local life,60.76
+x-0023,g-0089,Italy,Adventure,136.46
+x-0024,g-0049,Italy,Local life,63.92
+x-0025,g-0059,Turkey,Food,71.23
+x-0026,g-0015,Turkey,Nature,96.0
+x-0027,g-0051,Turkey,Museum,41.27
+x-0028,g-0108,Georgia,Museum,42.33
+x-0029,g-0055,Italy,City tour,44.82
+x-0030,g-0064,UAE,Adventure,144.23
+x-0031,g-0131,Spain,Food,56.15
+x-0032,g-0051,Turkey,Nature,87.59
+x-0033,g-0135,Italy,Local life,68.44
+x-0034,g-0021,Turkey,Adventure,109.73
+x-0035,g-0073,Spain,City tour,41.81
+x-0036,g-0018,Thailand,Nature,69.72
+x-0037,g-0132,Thailand,Museum,48.14
+x-0038,g-0089,Italy,Food,61.89
+x-0039,g-0060,Spain,City tour,33.86
+x-0040,g-0014,Spain,Nature,90.92
+x-0041,g-0009,Spain,Adventure,92.72
+x-0042,g-0090,Spain,Local life,70.16
+x-0043,g-0053,Turkey,Food,69.39
+x-0044,g-0130,Spain,Food,68.76
+x-0045,g-0084,Spain,City tour,54.51
+x-0046,g-0092,Thailand,Local life,50.09
+x-0047,g-0111,Thailand,Adventure,93.66
+x-0048,g-0008,Thailand,Local life,60.05
+x-0049,g-0035,Turkey,Museum,34.94
+x-0050,g-0081,Georgia,City tour,60.94
+x-0051,g-0050,Spain,Museum,41.57
+x-0052,g-0104,Turkey,Food,53.22
+x-0053,g-0132,Thailand,Food,64.75
+x-0054,g-0002,UAE,City tour,54.98
+x-0055,g-0134,Turkey,City tour,49.66
+x-0056,g-0054,Thailand,Food,77.18
+x-0057,g-0106,Turkey,Local life,69.51
+x-0058,g-0004,Spain,Nature,121.75
+x-0059,g-0054,Thailand,Adventure,132.78
+x-0060,g-0044,Spain,City tour,38.09
+x-0061,g-0014,Spain,Nature,79.49
+x-0062,g-0095,UAE,Food,68.54
+x-0063,g-0048,Georgia,City tour,59.59
+x-0064,g-0015,Turkey,Food,59.9
+x-0065,g-0040,UAE,City tour,48.84
+x-0066,g-0082,Georgia,Local life,48.89
+x-0067,g-0111,Thailand,Adventure,98.08
+x-0068,g-0053,Turkey,Food,64.68
+x-0069,g-0024,Italy,Nature,80.21
+x-0070,g-0124,Georgia,Food,56.62
+x-0071,g-0041,Spain,City tour,63.55
+x-0072,g-0015,Turkey,Nature,92.22
+x-0073,g-0045,Turkey,Adventure,81.31
+x-0074,g-0065,Thailand,Adventure,110.51
+x-0075,g-0089,Italy,City tour,38.79
+x-0076,g-0071,Turkey,Museum,54.63
+x-0077,g-0009,Spain,City tour,69.69
+x-0078,g-0088,Italy,City tour,53.46
+x-0079,g-0129,Thailand,City tour,45.71
+x-0080,g-0136,Spain,City tour,47.54
+x-0081,g-0063,UAE,Food,66.12
+x-0082,g-0139,Georgia,Food,70.62
+x-0083,g-0081,Georgia,Nature,105.97
+x-0084,g-0136,Spain,Food,84.38
+x-0085,g-0033,Thailand,City tour,63.44
+x-0086,g-0123,Thailand,Local life,64.93
+x-0087,g-0005,Turkey,Local life,49.92
+x-0088,g-0041,Spain,City tour,46.52
+x-0089,g-0028,UAE,Food,72.79
+x-0090,g-0135,Italy,City tour,42.33
+x-0091,g-0072,UAE,Local life,66.45
+x-0092,g-0012,Thailand,Food,82.43
+x-0093,g-0033,Thailand,City tour,59.3
+x-0094,g-0048,Georgia,Nature,92.73
+x-0095,g-0062,UAE,Nature,56.45
+x-0096,g-0037,Turkey,City tour,66.96
+x-0097,g-0099,Georgia,Food,51.69
+x-0098,g-0104,Turkey,Food,70.02
+x-0099,g-0035,Turkey,Food,80.02
+x-0100,g-0101,Turkey,Food,76.65
+x-0101,g-0131,Spain,Adventure,84.7
+x-0102,g-0001,Georgia,Adventure,88.25
+x-0103,g-0005,Turkey,Nature,89.39
+x-0104,g-0103,Spain,Nature,92.82
+x-0105,g-0027,UAE,Museum,35.23
+x-0106,g-0137,Italy,Food,77.09
+x-0107,g-0015,Turkey,Nature,61.82
+x-0108,g-0090,Spain,City tour,60.07
+x-0109,g-0042,Thailand,City tour,45.41
+x-0110,g-0124,Georgia,City tour,54.78
+x-0111,g-0063,UAE,Nature,83.66
+x-0112,g-0096,UAE,Nature,102.76
+x-0113,g-0052,UAE,Museum,45.92
+x-0114,g-0096,UAE,Museum,39.26
+x-0115,g-0132,Thailand,Adventure,117.12
+x-0116,g-0029,Italy,City tour,74.82
+x-0117,g-0036,UAE,Food,81.59
+x-0118,g-0013,Georgia,Adventure,108.83
+x-0119,g-0071,Turkey,Nature,72.25
+x-0120,g-0086,Turkey,Museum,39.12
+x-0121,g-0028,UAE,City tour,60.61
+x-0122,g-0066,Spain,Local life,52.95
+x-0123,g-0045,Turkey,Food,72.03
+x-0124,g-0062,UAE,Local life,79.3
+x-0125,g-0134,Turkey,Adventure,112.98
+x-0126,g-0028,UAE,Local life,50.76
+x-0127,g-0028,UAE,City tour,75.17
+x-0128,g-0108,Georgia,Museum,57.96
+x-0129,g-0044,Spain,City tour,58.87
+x-0130,g-0084,Spain,Food,88.53
+x-0131,g-0030,UAE,Food,68.54
+x-0132,g-0075,Turkey,Food,81.39
+x-0133,g-0128,Italy,Food,66.51
+x-0134,g-0092,Thailand,Nature,64.26
+x-0135,g-0129,Thailand,Food,105.59
+x-0136,g-0121,Thailand,Food,53.77
+x-0137,g-0027,UAE,Food,75.86
+x-0138,g-0121,Thailand,Nature,89.37
+x-0139,g-0116,Spain,City tour,59.02
+x-0140,g-0003,Turkey,Nature,83.63
+x-0141,g-0103,Spain,Food,70.97
+x-0142,g-0137,Italy,Museum,45.1
+x-0143,g-0062,UAE,Adventure,119.5
+x-0144,g-0051,Turkey,Museum,43.99
+x-0145,g-0059,Turkey,Nature,83.95
+x-0146,g-0118,UAE,Local life,48.02
+x-0147,g-0096,UAE,City tour,73.57
+x-0148,g-0113,Thailand,Food,78.94
+x-0149,g-0062,UAE,Local life,65.37
+x-0150,g-0052,UAE,Adventure,97.64
+x-0151,g-0012,Thailand,Nature,69.64
+x-0152,g-0039,Georgia,City tour,62.36
+x-0153,g-0130,Spain,Food,69.93
+x-0154,g-0131,Spain,Local life,70.04
+x-0155,g-0113,Thailand,Nature,64.31
+x-0156,g-0101,Turkey,Food,92.05
+x-0157,g-0113,Thailand,City tour,62.76
+x-0158,g-0081,Georgia,Adventure,108.39
+x-0159,g-0113,Thailand,Museum,47.7
+x-0160,g-0002,UAE,Local life,71.4
+x-0161,g-0130,Spain,Food,54.67
+x-0162,g-0054,Thailand,Food,93.74
+x-0163,g-0087,Thailand,Food,78.26
+x-0164,g-0129,Thailand,Museum,38.42
+x-0165,g-0126,Georgia,Food,57.79
+x-0166,g-0130,Spain,City tour,63.59
+x-0167,g-0053,Turkey,Food,74.74
+x-0168,g-0068,Spain,City tour,58.69
+x-0169,g-0123,Thailand,Adventure,110.53
+x-0170,g-0038,Turkey,City tour,44.25
+x-0171,g-0024,Italy,Museum,48.03
+x-0172,g-0069,Georgia,Nature,81.98
+x-0173,g-0116,Spain,City tour,53.79
+x-0174,g-0098,UAE,Museum,62.83
+x-0175,g-0139,Georgia,Adventure,127.21
+x-0176,g-0097,Georgia,Nature,99.18
+x-0177,g-0124,Georgia,Museum,65.55
+x-0178,g-0070,Spain,Adventure,117.61
+x-0179,g-0093,UAE,Local life,64.36
+x-0180,g-0003,Turkey,Adventure,96.55
+x-0181,g-0090,Spain,Food,66.13
+x-0182,g-0096,UAE,Nature,53.68
+x-0183,g-0052,UAE,Museum,50.26
+x-0184,g-0128,Italy,Food,55.58
+x-0185,g-0039,Georgia,Museum,51.15
+x-0186,g-0082,Georgia,Adventure,109.15
+x-0187,g-0104,Turkey,Food,73.66
+x-0188,g-0129,Thailand,Local life,62.52
+x-0189,g-0011,Georgia,Local life,78.72
+x-0190,g-0042,Thailand,Food,87.67
+x-0191,g-0099,Georgia,City tour,53.72
+x-0192,g-0007,Turkey,Local life,52.81
+x-0193,g-0090,Spain,City tour,62.98
+x-0194,g-0112,Thailand,Adventure,90.7
+x-0195,g-0060,Spain,City tour,38.89
+x-0196,g-0113,Thailand,City tour,58.84
+x-0197,g-0002,UAE,Food,87.79
+x-0198,g-0129,Thailand,Food,66.75
+x-0199,g-0048,Georgia,Local life,67.59
+x-0200,g-0140,Turkey,City tour,49.96
+x-0201,g-0037,Turkey,City tour,61.02
+x-0202,g-0009,Spain,Nature,101.75
+x-0203,g-0099,Georgia,Local life,60.02
+x-0204,g-0048,Georgia,Food,58.68
+x-0205,g-0131,Spain,Adventure,81.15
+x-0206,g-0054,Thailand,City tour,63.0
+x-0207,g-0120,Georgia,Adventure,87.5
+x-0208,g-0116,Spain,Nature,90.69
+x-0209,g-0075,Turkey,Local life,71.82
+x-0210,g-0113,Thailand,Nature,77.33
+x-0211,g-0104,Turkey,Local life,61.12
+x-0212,g-0084,Spain,Food,84.95
+x-0213,g-0112,Thailand,Nature,72.63
+x-0214,g-0099,Georgia,Nature,71.08
+x-0215,g-0093,UAE,Food,68.96
+x-0216,g-0128,Italy,Local life,77.49
+x-0217,g-0110,Turkey,Adventure,141.89
+x-0218,g-0082,Georgia,Local life,61.88
+x-0219,g-0054,Thailand,Food,62.77
+x-0220,g-0068,Spain,Adventure,131.07
+x-0221,g-0033,Thailand,Food,50.37
+x-0222,g-0021,Turkey,Local life,65.81
+x-0223,g-0048,Georgia,City tour,53.57
+x-0224,g-0128,Italy,Nature,104.8
+x-0225,g-0136,Spain,City tour,67.56
+x-0226,g-0135,Italy,Nature,70.58
+x-0227,g-0128,Italy,Food,74.17
+x-0228,g-0033,Thailand,Local life,56.53
+x-0229,g-0115,Turkey,Local life,59.67
+x-0230,g-0119,UAE,Food,80.0
+x-0231,g-0022,Italy,Adventure,103.37
+x-0232,g-0038,Turkey,Nature,87.97
+x-0233,g-0109,Georgia,Food,84.41
+x-0234,g-0051,Turkey,Food,91.64
+x-0235,g-0008,Thailand,City tour,56.81
+x-0236,g-0027,UAE,City tour,55.14
+x-0237,g-0027,UAE,Museum,35.23
+x-0238,g-0021,Turkey,Museum,56.56
+x-0239,g-0030,UAE,Museum,47.93
+x-0240,g-0097,Georgia,Local life,64.54
+x-0241,g-0028,UAE,City tour,54.83
+x-0242,g-0111,Thailand,Local life,67.09
+x-0243,g-0061,Thailand,Adventure,125.28
+x-0244,g-0048,Georgia,Adventure,127.73
+x-0245,g-0004,Spain,Museum,56.76
+x-0246,g-0035,Turkey,City tour,56.36
+x-0247,g-0049,Italy,Local life,82.89
+x-0248,g-0017,Georgia,Nature,101.18
+x-0249,g-0046,Italy,Adventure,108.81
+x-0250,g-0117,UAE,City tour,37.79
+x-0251,g-0006,Spain,Museum,44.68
+x-0252,g-0099,Georgia,Food,92.2
+x-0253,g-0124,Georgia,Nature,73.14
+x-0254,g-0037,Turkey,Adventure,111.63
+x-0255,g-0024,Italy,City tour,55.61
+x-0256,g-0093,UAE,City tour,63.16
+x-0257,g-0046,Italy,City tour,50.23
+x-0258,g-0095,UAE,City tour,45.55
+x-0259,g-0099,Georgia,City tour,59.54
+x-0260,g-0116,Spain,City tour,46.77
+x-0261,g-0067,Italy,Food,48.21
+x-0262,g-0128,Italy,Nature,113.16
+x-0263,g-0018,Thailand,Adventure,128.36
+x-0264,g-0025,Spain,Food,96.41
+x-0265,g-0054,Thailand,City tour,62.5
+x-0266,g-0058,Thailand,Adventure,123.47
+x-0267,g-0067,Italy,Food,76.79
+x-0268,g-0104,Turkey,City tour,52.19
+x-0269,g-0024,Italy,Museum,48.06
+x-0270,g-0114,Italy,Local life,56.73
+x-0271,g-0032,Italy,Food,58.14
+x-0272,g-0086,Turkey,Local life,59.23
+x-0273,g-0127,Italy,City tour,66.55
+x-0274,g-0130,Spain,City tour,42.02
+x-0275,g-0017,Georgia,City tour,42.18
+x-0276,g-0104,Turkey,Adventure,121.71
+x-0277,g-0137,Italy,Museum,40.71
+x-0278,g-0043,Italy,Nature,92.43
+x-0279,g-0039,Georgia,Local life,74.22
+x-0280,g-0026,Turkey,Museum,47.66
+x-0281,g-0099,Georgia,City tour,47.85
+x-0282,g-0050,Spain,Nature,104.63
+x-0283,g-0013,Georgia,City tour,61.21
+x-0284,g-0060,Spain,Nature,85.41
+x-0285,g-0135,Italy,Local life,62.76
+x-0286,g-0057,Thailand,Museum,46.96
+x-0287,g-0036,UAE,Food,67.96
+x-0288,g-0020,UAE,Museum,31.08
+x-0289,g-0065,Thailand,City tour,61.29
+x-0290,g-0008,Thailand,Food,80.95
+x-0291,g-0115,Turkey,Museum,25.78
+x-0292,g-0092,Thailand,City tour,58.96
+x-0293,g-0098,UAE,City tour,71.07
+x-0294,g-0066,Spain,Nature,67.75
+x-0295,g-0032,Italy,Food,71.05
+x-0296,g-0086,Turkey,Food,69.64
+x-0297,g-0051,Turkey,Local life,81.83
+x-0298,g-0063,UAE,City tour,64.9
+x-0299,g-0125,Turkey,City tour,45.46
+x-0300,g-0058,Thailand,Local life,66.88
+x-0301,g-0058,Thailand,City tour,76.38
+x-0302,g-0086,Turkey,Local life,55.92
+x-0303,g-0049,Italy,Nature,84.83
+x-0304,g-0070,Spain,Museum,48.07
+x-0305,g-0015,Turkey,Food,64.09
+x-0306,g-0054,Thailand,Food,94.85
+x-0307,g-0101,Turkey,Adventure,100.64
+x-0308,g-0008,Thailand,City tour,40.5
+x-0309,g-0053,Turkey,Adventure,99.61
+x-0310,g-0060,Spain,Adventure,122.93
+x-0311,g-0108,Georgia,Nature,72.79
+x-0312,g-0005,Turkey,City tour,56.94
+x-0313,g-0103,Spain,Nature,93.61
+x-0314,g-0006,Spain,Nature,66.5
+x-0315,g-0109,Georgia,City tour,48.52
+x-0316,g-0116,Spain,Local life,66.96
+x-0317,g-0094,UAE,City tour,60.83
+x-0318,g-0047,Thailand,Local life,56.89
+x-0319,g-0099,Georgia,City tour,55.48
+x-0320,g-0055,Italy,City tour,51.24
+x-0321,g-0052,UAE,Nature,96.14
+x-0322,g-0013,Georgia,City tour,59.05
+x-0323,g-0114,Italy,City tour,50.37
+x-0324,g-0124,Georgia,City tour,58.65
+x-0325,g-0106,Turkey,Adventure,101.83
+x-0326,g-0120,Georgia,City tour,58.45
+x-0327,g-0063,UAE,Nature,92.21
+x-0328,g-0019,Spain,Nature,121.28
+x-0329,g-0092,Thailand,Museum,41.34
+x-0330,g-0058,Thailand,Food,70.17
+x-0331,g-0090,Spain,Food,63.61
+x-0332,g-0117,UAE,Local life,51.29
+x-0333,g-0062,UAE,Adventure,100.96
+x-0334,g-0023,Turkey,Local life,70.54
+x-0335,g-0127,Italy,Nature,96.28
+x-0336,g-0137,Italy,Adventure,115.85
+x-0337,g-0140,Turkey,Local life,59.65
+x-0338,g-0129,Thailand,Museum,40.09
+x-0339,g-0058,Thailand,Local life,52.6
+x-0340,g-0122,Spain,City tour,48.59
+x-0341,g-0001,Georgia,City tour,41.41
+x-0342,g-0034,Italy,Museum,54.75
+x-0343,g-0096,UAE,Museum,58.55
+x-0344,g-0126,Georgia,Museum,28.67
+x-0345,g-0118,UAE,Museum,46.29
+x-0346,g-0048,Georgia,Museum,46.16
+x-0347,g-0089,Italy,Local life,65.37
+x-0348,g-0117,UAE,Food,64.32
+x-0349,g-0129,Thailand,Food,85.25
+x-0350,g-0016,UAE,Nature,91.28
+x-0351,g-0069,Georgia,Nature,100.82
+x-0352,g-0022,Italy,Adventure,95.4
+x-0353,g-0093,UAE,Food,54.07
+x-0354,g-0076,UAE,City tour,58.23
+x-0355,g-0086,Turkey,Local life,52.08
+x-0356,g-0029,Italy,City tour,64.25
+x-0357,g-0069,Georgia,Nature,52.46
+x-0358,g-0047,Thailand,Food,65.93
+x-0359,g-0094,UAE,Food,64.02
+x-0360,g-0085,Thailand,Adventure,103.42

@@ -1,0 +1,25 @@
+name: Analytics CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reproduce-analysis:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Generate synthetic data
+        run: python src/generate_data.py
+      - name: Run analysis
+        run: python src/run_analysis.py
+      - name: Build executed notebook
+        run: python src/build_notebook.py
+      - name: Smoke check
+        run: python tests/smoke_check.py

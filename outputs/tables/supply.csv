@@ -1,0 +1,37 @@
+country,category,bookings,avg_order_value,cancellation_rate,avg_rating,gross_revenue
+Georgia,Food,94,69.54,0.1489,4.58,6537.21
+Georgia,Adventure,64,109.76,0.1406,4.51,7024.58
+Turkey,Nature,124,87.68,0.129,4.51,10872.86
+UAE,Museum,57,46.94,0.1228,4.53,2675.36
+Spain,Nature,91,88.11,0.1209,4.54,8017.93
+Thailand,Nature,91,83.04,0.1209,4.55,7556.58
+UAE,Local life,101,62.65,0.1089,4.6,6327.64
+Georgia,City tour,122,55.02,0.1066,4.57,6712.44
+Turkey,City tour,215,52.8,0.0977,4.56,11351.44
+Georgia,Nature,76,88.16,0.0921,4.58,6700.32
+UAE,Nature,92,86.8,0.087,4.54,7985.36
+Italy,Adventure,129,110.94,0.0853,4.55,14311.15
+Italy,Nature,108,83.47,0.0833,4.55,9015.1
+Thailand,Local life,87,63.01,0.0805,4.64,5482.24
+UAE,City tour,165,56.53,0.0788,4.59,9327.92
+Georgia,Local life,90,63.74,0.0778,4.59,5736.37
+Spain,City tour,198,54.38,0.0758,4.61,10767.27
+UAE,Food,120,72.42,0.075,4.66,8690.1
+UAE,Adventure,94,112.65,0.0745,4.53,10588.81
+Spain,Local life,96,64.16,0.0729,4.63,6158.96
+Thailand,Adventure,69,111.04,0.0725,4.56,7661.57
+Turkey,Adventure,117,112.56,0.0684,4.54,13169.7
+Turkey,Food,153,71.66,0.0654,4.66,10963.36
+Spain,Adventure,92,111.18,0.0652,4.55,10228.52
+Italy,Local life,146,62.38,0.0616,4.64,9106.98
+Italy,City tour,256,55.66,0.0586,4.59,14249.19
+Thailand,Museum,71,45.04,0.0563,4.63,3197.56
+Turkey,Museum,96,46.66,0.0521,4.62,4479.44
+Turkey,Local life,105,61.65,0.0476,4.63,6473.17
+Italy,Food,212,71.97,0.0472,4.65,15258.32
+Spain,Museum,91,45.49,0.044,4.61,4139.15
+Thailand,City tour,143,55.97,0.035,4.6,8004.12
+Georgia,Museum,59,43.44,0.0339,4.6,2562.8
+Thailand,Food,123,71.89,0.0325,4.69,8842.83
+Spain,Food,157,73.28,0.0318,4.68,11504.27
+Italy,Museum,118,41.61,0.0254,4.6,4909.62

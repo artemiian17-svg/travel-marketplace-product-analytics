@@ -1,0 +1,5 @@
+variant,platform_group,sessions,checkout_starts,bookings,checkout_start_rate,booking_rate
+control,desktop,5949,1211,739,0.2036,0.1242
+treatment,desktop,5910,1316,801,0.2227,0.1355
+control,mobile,15525,1884,948,0.1214,0.0611
+treatment,mobile,15614,1970,1019,0.1262,0.0653
